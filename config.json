@@ -1,0 +1,11 @@
+{
+  "webviewHost": "ak-webview.hypergryph.com",
+  "channelPath": "/page/communication-channel",
+  "targetOrigin": "https://endfield.hypergryph.com",
+  "targetPath": "/cloud",
+  "delayMs": 5000,
+  "gameProcess": "arknights.exe",
+  "mitmPort": 8888,
+  "tunnelPort": 8889,
+  "pacPort": 8081
+}

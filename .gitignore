@@ -1,0 +1,14 @@
+# runtime artifacts (never commit)
+node_modules/
+.http-mitm-proxy/
+*.log
+*.pid
+injected.flag
+
+# machine-specific backups
+proxy-backup*.txt
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

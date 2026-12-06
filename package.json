@@ -1,0 +1,24 @@
+{
+  "name": "arknights-stargate",
+  "version": "1.0.0",
+  "description": "Local-only MITM bridge that makes the Arknights in-game channel webview show the Cloud Endfield page after 5 seconds. Windows-only, no tokens leave your machine, auto-restores on game exit.",
+  "main": "inject-proxy.js",
+  "scripts": {
+    "arm": "echo Windows only: run start.cmd",
+    "clean": "echo Windows only: run cleanup.ps1"
+  },
+  "keywords": [
+    "arknights",
+    "endfield",
+    "webview",
+    "mitm",
+    "windows"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "http-mitm-proxy": "1.1.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
